@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+*.pdf
+.env
+.env.local
+.DS_Store
+
+# Local client artifacts — not part of the code
+audits/
+proposals/
+
+# Local Claude Code settings
+.claude/
